@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+data/
+models/
+reports/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+
+*.pth
+*.nii.gz
+.venv/
+venv/
